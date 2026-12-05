@@ -1,0 +1,8 @@
+{
+  "name": "Remix StoryStudio AI",
+  "description": "AI story video creator for 3D animated and cinematic videos up to 30 minutes from scripts and reference images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
